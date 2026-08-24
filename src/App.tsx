@@ -26,6 +26,7 @@ import Support from "@/engineer/pages/Support";
 
 // Customer Portal Pages
 import Analytics from "@/pages/Analytics";
+import Customize from "@/pages/Customize";
 import Monitor from "@/pages/Monitor";
 import NetworkMap from "@/pages/Network";
 import Sites from "@/pages/Sites";
@@ -323,6 +324,9 @@ function AppRouter() {
       {/* ── Customer Portal ──────────────────────────────── */}
       <Route path="/analytics">
         <Layout><Analytics /></Layout>
+      </Route>
+      <Route path="/customize">
+        <Layout><Customize /></Layout>
       </Route>
       <Route path="/monitor">
         <Layout><Monitor /></Layout>

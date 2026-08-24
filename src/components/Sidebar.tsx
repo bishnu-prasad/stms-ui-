@@ -66,6 +66,7 @@ const navSections: NavSection[] = [
         children: [
           { name: "Overview", href: "/analytics?tab=overview", icon: LayoutDashboard },
           { name: "Analytics", href: "/analytics?tab=performance", icon: BarChart3 },
+          { name: "Customize", href: "/customize", icon: SlidersHorizontal },
         ],
       },
       {
